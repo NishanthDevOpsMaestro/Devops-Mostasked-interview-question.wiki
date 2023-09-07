@@ -1,0 +1,4 @@
+Welcome to the Devops-Mostasked-interview-question wiki!
+![Screenshot 2023-09-07 at 9 57 03 PM](https://github.com/NishanthDevOpsMaestro/Devops-Mostasked-interview-question/assets/108169504/690972cf-5a50-4f67-ae89-bc923dce91c7)
+![Screenshot 2023-09-07 at 9 56 56 PM](https://github.com/NishanthDevOpsMaestro/Devops-Mostasked-interview-question/assets/108169504/f24a1f83-7f3a-4c61-8334-e0a4e454f5f1)
+![Screenshot 2023-09-07 at 9 56 49 PM](https://github.com/NishanthDevOpsMaestro/Devops-Mostasked-interview-question/assets/108169504/c388f1f7-2263-41bf-b37d-5f9d51aeec80)
