@@ -5,3 +5,5 @@ Welcome to the Devops-Mostasked-interview-question wiki!
 [memcached-ug.pdf](https://github.com/NishanthDevOpsMaestro/Devops-Mostasked-interview-question/files/12551742/memcached-ug.pdf)
 ![Screenshot 2023-09-08 at 10 34 46 PM](https://github.com/NishanthDevOpsMaestro/Devops-Mostasked-interview-question/assets/108169504/a8fe5a72-d6dd-4eff-91b7-6a72e7165d39)
 ![Screenshot 2023-09-08 at 10 34 56 PM](https://github.com/NishanthDevOpsMaestro/Devops-Mostasked-interview-question/assets/108169504/0f877665-666d-4400-ad08-e544616c926c)
+
+![1694860807229](https://github.com/NishanthDevOpsMaestro/Devops-Mostasked-interview-question/assets/108169504/0b7b9bd7-35cc-4c44-883b-bdfc8c8f343d)
