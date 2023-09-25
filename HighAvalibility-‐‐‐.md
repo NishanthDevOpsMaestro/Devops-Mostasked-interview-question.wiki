@@ -6,4 +6,14 @@ Welcome to the Devops-Mostasked-interview-question wiki!
 ![Screenshot 2023-09-08 at 10 34 46 PM](https://github.com/NishanthDevOpsMaestro/Devops-Mostasked-interview-question/assets/108169504/a8fe5a72-d6dd-4eff-91b7-6a72e7165d39)
 ![Screenshot 2023-09-08 at 10 34 56 PM](https://github.com/NishanthDevOpsMaestro/Devops-Mostasked-interview-question/assets/108169504/0f877665-666d-4400-ad08-e544616c926c)
 
-![1694860807229](https://github.com/NishanthDevOpsMaestro/Devops-Mostasked-interview-question/assets/108169504/0b7b9bd7-35cc-4c44-883b-bdfc8c8f343d)
+![1694860807229](https:/
+![Screenshot 2023-09-20 at 11 04 14 PM](https://github.com/NishanthDevOpsMaestro/Devops-Mostasked-interview-question/assets/108169504/e516b360-1a30-485b-9690-f6f3ba2b5b7b)
+/github.com/NishanthDevOpsMaestro/Devops-Mostasked-interview-question/assets/108169504/0b7b9bd7-35cc-4c44-883b-bdfc8c8f343d)
+
+![Screenshot 2
+![Screenshot 2023-09-25 at 10 45 26 PM](https://github.com/NishanthDevOpsMaestro/Devops-Mostasked-interview-question/assets/108169504/4691a0f0-a949-4445-a00e-5e5d7d6869c9)
+![Screenshot 2023-09-25 at 10 45 40 PM](https://github.com/NishanthDevOpsMaestro/Devops-Mostasked-interview-question/assets/108169504/f667da4f-08b2-4acb-bbd3-509a41922d3a)
+![Screenshot 2023-09-25 at 10 45 57 PM](https://github.com/NishanthDevOpsMaestro/Devops-Mostasked-interview-question/assets/108169504/eaac9026-8690-4e19-bd94-f758f8559e77)
+![Screenshot 2023-09-25 at 10 46 14 PM](https://github.com/NishanthDevOpsMaestro/Devops-Mostasked-interview-question/assets/108169504/f13bd0b2-7928-411b-b5ff-c5318f5c3ff7)
+![Screenshot 2023-09-25 at 10 46 38 PM](https://github.com/NishanthDevOpsMaestro/Devops-Mostasked-interview-question/assets/108169504/c04a5250-41b0-424a-85a4-5f2249bd2e33)
+023-09-25 at 10 44 57 PM](https://github.com/NishanthDevOpsMaestro/Devops-Mostasked-interview-question/assets/108169504/f9123423-b8ad-42e8-ad71-cf5d78ddf0db)
